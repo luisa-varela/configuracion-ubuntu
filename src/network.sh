@@ -1,2 +1,4 @@
 #!/bin/bash
 this script is used to configure network settings on a Linux system.
+quiero escribir un script que configure la red en un sistema Linux. El script debe permitir al usuario establecer una dirección IP estática, una máscara de subred y una puerta de enlace predeterminada. Además, debe permitir al usuario reiniciar el servicio de red para aplicar los cambios.
+Aquí tienes un ejemplo de script en Bash que permite configurar la red en un sistema Linux. Este script solicita al usuario que ingrese la dirección IP estática, la máscara de subred y la puerta de enlace predeterminada, y luego reinicia el servicio de red para aplicar los cambios.

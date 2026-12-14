@@ -1,0 +1,1 @@
+echo "Un libro es una obra escrita, ilustrada o impresa formada por un conjunto de hojas unidas (encuadernadas) y protegidas por cubiertas. También se aplica a obras extensas en formato digital o sonoro, como los libros electrónicos o audiolibros"
